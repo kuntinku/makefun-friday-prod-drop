@@ -1,0 +1,1 @@
+Friday 5pm: I just dropped the prod database. Good news. p99 latency is now zero.
