@@ -14,6 +14,8 @@ LINE = (
 
 
 def main() -> None:
+    # Guard: the judged line must be non-empty and within the 1-200 char gate.
+    assert LINE and 1 <= len(LINE) <= 200, "entry line must be 1-200 chars"
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
